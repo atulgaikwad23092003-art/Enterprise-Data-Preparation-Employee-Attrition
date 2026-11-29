@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Enterprise Data Preparation for Employee Attrition
 
 This is a separate project folder for Assignment 2: **Enterprise Data Preparation for Employee Attrition**.
@@ -21,4 +20,4 @@ python src/preprocessing_pipeline.py
 The raw dataset is stored separately under `data/raw/`. The model-ready dataset is exported under `data/processed/`.
 =======
 # Enterprise-Data-Preparation-Employee-Attrition
->>>>>>> 6cf78dfbf81bd82e2421d855d962b725f0142fe0
+
